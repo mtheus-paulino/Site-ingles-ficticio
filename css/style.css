@@ -1,0 +1,48 @@
+/* =========================================================
+   BASE & MICRO-INTERAÇÕES
+   ========================================================= */
+body {
+  background-color: #FAFAFA;
+  color: #0F172A;
+  overflow-x: hidden;
+}
+
+/* Botões arredondados com elevação e transição fluida */
+.btn-pill {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.3s ease,
+              background-color 0.25s ease;
+}
+
+.btn-pill:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+.btn-pill:active {
+  transform: translateY(0px) scale(0.98);
+}
+
+/* Animação Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Padrão sutil de pontos britânicos */
+.bg-british-dots {
+  background-image: radial-gradient(#1E3A8A 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Carimbo estilo passaporte */
+.passport-stamp {
+  border: 2px dashed rgba(225, 29, 72, 0.45);
+  transform: rotate(-4deg);
+}

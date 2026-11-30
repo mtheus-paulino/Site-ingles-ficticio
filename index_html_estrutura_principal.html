@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Camila Andrade | Inglês com Leveza, Cultura e Confiança</title>
+  <meta name="description" content="Aprenda inglês de verdade com a Teacher Camila Andrade. Aulas particulares online via Google Meet ou presenciais, focadas em conversação, viagens e carreira." />
+
+  <!-- Google Fonts: Fraunces (Editorial Display) & Plus Jakarta Sans (Clean Modern Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuração do Tailwind (deve vir logo após o CDN do Tailwind) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: {
+              50: '#EFF6FF',
+              100: '#DBEAFE',
+              600: '#2563EB',
+              800: '#1E40AF',
+              900: '#1E3A8A',
+              950: '#172554',
+            },
+            coral: {
+              50: '#FFF1F2',
+              100: '#FFE4E6',
+              500: '#F43F5E',
+              600: '#E11D48',
+              700: '#BE123C',
+            },
+            sun: {
+              50: '#FFFBEB',
+              100: '#FEF3C7',
+              400: '#FBBF24',
+              500: '#F59E0B',
+              600: '#D97706',
+            },
+            cream: '#FAFAFA',
+          },
+          fontFamily: {
+            display: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 20px 40px -15px rgba(30, 58, 138, 0.08)',
+            'card': '0 10px 30px -5px rgba(15, 23, 42, 0.05)',
+            'glow-coral': '0 12px 28px -6px rgba(225, 29, 72, 0.35)',
+            'glow-royal': '0 12px 28px -6px rgba(30, 58, 138, 0.35)',
+            'glow-green': '0 12px 28px -6px rgba(22, 163, 74, 0.38)',
+          },
+          animation: {
+            'float-slow': 'float 5s ease-in-out infinite',
+            'float-delayed': 'float 6s ease-in-out 1.5s infinite',
+            'spin-slow': 'spin 24s linear infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-10px)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- CSS Customizado na pasta css/ -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="font-sans antialiased selection:bg-coral-600 selection:text-white">
+
+  <!-- ==================== 1. NAVBAR RESPONSIVA ==================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/85 backdrop-blur-md border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-full bg-royal-900 flex items-center justify-center text-white relative overflow-hidden shadow-md group-hover:scale-105 transition-transform">
+            <span class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_#E11D48_2px,_transparent_2px)] bg-[length:8px_8px]"></span>
+            <span class="font-display font-bold text-xl tracking-tight relative z-10 text-sun-400">C<span class="text-white">A</span></span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-lg sm:text-xl text-royal-900 leading-none tracking-tight">
+              Teacher Camila
+            </span>
+            <span class="text-[11px] font-semibold uppercase tracking-widest text-coral-600 mt-0.5">
+              English &amp; Culture
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a href="#sobre" class="text-sm font-semibold text-slate-600 hover:text-royal-900 transition-colors">Sobre Mim</a>
+          <a href="#portfolio" class="text-sm font-semibold text-slate-600 hover:text-royal-900 transition-colors">Resultados &amp; Materiais</a>
+          <a href="#servicos" class="text-sm font-semibold text-slate-600 hover:text-royal-900 transition-colors">Aulas &amp; Formatos</a>
+          <a href="#contato" class="text-sm font-semibold text-slate-600 hover:text-royal-900 transition-colors">Contato</a>
+        </nav>
+
+        <!-- CTA Desktop -->
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contato" class="btn-pill inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-coral-600 hover:bg-coral-700 text-white text-sm font-bold shadow-glow-coral">
+            <span>Aula Experimental</span>
+            <i data-lucide="sparkles" class="w-4 h-4 text-sun-400"></i>
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="md:hidden p-2.5 rounded-full text-royal-900 hover:bg-royal-50 transition-colors focus:outline-none">
+          <i id="menu-icon-open" data-lucide="menu" class="w-6 h-6"></i>
+          <i id="menu-icon-close" data-lucide="x" class="w-6 h-6 hidden"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 shadow-xl">
+      <div class="flex flex-col space-y-2">
+        <a href="#sobre" class="mobile-link px-4 py-3 rounded-2xl text-base font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-900 transition-colors">Sobre Mim</a>
+        <a href="#portfolio" class="mobile-link px-4 py-3 rounded-2xl text-base font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-900 transition-colors">Resultados &amp; Materiais</a>
+        <a href="#servicos" class="mobile-link px-4 py-3 rounded-2xl text-base font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-900 transition-colors">Aulas Online &amp; Presenciais</a>
+        <a href="#contato" class="mobile-link px-4 py-3 rounded-2xl text-base font-semibold text-slate-700 hover:bg-royal-50 hover:text-royal-900 transition-colors">Contato</a>
+        <div class="pt-3">
+          <a href="#contato" class="mobile-link btn-pill w-full flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-coral-600 text-white font-bold shadow-glow-coral">
+            <span>Agendar Papo Gratuito</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 overflow-hidden">
+    <div class="absolute top-12 -left-24 w-80 h-80 bg-sun-400/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-32 -right-24 w-96 h-96 bg-royal-900/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute inset-0 bg-british-dots opacity-[0.03] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white border border-royal-900/10 shadow-sm mb-6">
+            <span class="flex items-center justify-center w-6 h-6 rounded-full bg-sun-100 text-sm">🇬🇧</span>
+            <span class="text-xs sm:text-sm font-bold text-royal-900 tracking-wide">
+              Aulas personalizadas • Online &amp; Presencial
+            </span>
+            <span class="w-2 h-2 rounded-full bg-coral-600 animate-ping"></span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.65rem] text-royal-950 leading-[1.12] tracking-tight mb-6">
+            Fale inglês com <span class="relative inline-block text-coral-600 italic">
+              confiança
+              <svg class="absolute -bottom-2 left-0 w-full h-3 text-sun-400" viewBox="0 0 200 12" fill="none" preserveAspectRatio="none">
+                <path d="M2 9.5C55 2.5 145 2.5 198 9.5" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </span>, leveza e sem medo de errar.
+          </h1>
+
+          <p class="text-base sm:text-lg lg:text-xl text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+            Esqueça as aulas robóticas e listas intermináveis de gramática. Aqui você aprende o inglês da vida real — através de música, séries, cultura e conversas que realmente importam para você.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+            <a href="#contato" class="btn-pill w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-coral-600 hover:bg-coral-700 text-white font-bold text-base shadow-glow-coral">
+              <span>Quero destravar meu inglês</span>
+              <i data-lucide="message-circle-heart" class="w-5 h-5"></i>
+            </a>
+            <a href="#servicos" class="btn-pill w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white hover:bg-royal-50 text-royal-900 border-2 border-royal-900/15 font-bold text-base shadow-sm">
+              <span>Conhecer os formatos</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-coral-600"></i>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 pt-4 border-t border-slate-200/80">
+            <div class="flex items-center gap-3">
+              <div class="flex -space-x-2.5">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Aluna" class="w-9 h-9 rounded-full object-cover ring-2 ring-white" onerror="this.src='https://placehold.co/100x100/1E3A8A/FFFFFF?text=A1'">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Aluno" class="w-9 h-9 rounded-full object-cover ring-2 ring-white" onerror="this.src='https://placehold.co/100x100/E11D48/FFFFFF?text=A2'">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Aluna" class="w-9 h-9 rounded-full object-cover ring-2 ring-white" onerror="this.src='https://placehold.co/100x100/F59E0B/FFFFFF?text=A3'">
+              </div>
+              <div class="text-left">
+                <div class="flex items-center gap-1 text-sun-500">
+                  <i data-lucide="star" class="w-4 h-4 fill-sun-500"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-sun-500"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-sun-500"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-sun-500"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-sun-500"></i>
+                  <span class="text-xs font-extrabold text-royal-950 ml-1">5.0</span>
+                </div>
+                <p class="text-xs font-medium text-slate-500">+180 alunos destravados</p>
+              </div>
+            </div>
+
+            <div class="hidden sm:block h-8 w-px bg-slate-200"></div>
+
+            <div class="flex items-center gap-2 text-xs font-bold text-royal-900 bg-royal-50 px-3.5 py-2 rounded-full">
+              <i data-lucide="award" class="w-4 h-4 text-coral-600"></i>
+              <span>Certificação Cambridge CELTA</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual -->
+        <div class="lg:col-span-5 relative flex justify-center">
+          <div class="relative w-full max-w-md">
+            <div class="absolute -inset-4 rounded-[2.75rem] bg-gradient-to-tr from-royal-900 via-coral-600 to-sun-400 opacity-15 blur-xl"></div>
+            
+            <div class="relative rounded-[2.5rem] overflow-hidden bg-royal-900 border-4 border-white shadow-soft aspect-[4/5]">
+              <img 
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85" 
+                alt="Teacher Camila Andrade sorrindo" 
+                class="w-full h-full object-cover object-top"
+                onerror="this.src='https://placehold.co/800x1000/1E3A8A/FFFFFF?text=Teacher+Camila'"
+              />
+              <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-royal-950/80 via-royal-950/30 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 flex items-center justify-between text-white">
+                <div>
+                  <p class="font-display font-bold text-lg leading-tight">Teacher Camila Andrade</p>
+                  <p class="text-xs text-sun-300 font-medium">Ex-moradora de Londres • 8 anos de experiência</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-xs font-bold border border-white/30">
+                  C2 Proficient
+                </span>
+              </div>
+            </div>
+
+            <div class="animate-float-slow absolute -top-5 -left-3 sm:-left-8 bg-white rounded-3xl px-4 py-3 shadow-card border border-slate-100 flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-coral-50 flex items-center justify-center text-xl">
+                ☕
+              </div>
+              <div>
+                <p class="font-display font-bold text-royal-950 text-sm">Hello, mate! Let's chat?</p>
+                <p class="text-[11px] font-semibold text-coral-600">Conversação desde a 1ª aula</p>
+              </div>
+            </div>
+
+            <div class="animate-float-delayed absolute top-1/2 -right-3 sm:-right-7 -translate-y-1/2 bg-sun-400 text-royal-950 rounded-3xl p-3.5 shadow-lg border-2 border-white">
+              <div class="flex items-center gap-2">
+                <span class="text-xl">🇬🇧</span>
+                <span class="text-xl">🇺🇸</span>
+              </div>
+              <p class="text-[11px] font-extrabold uppercase tracking-wider mt-1">Real English</p>
+              <p class="text-[10px] font-semibold text-royal-900/80">Sotaques &amp; Cultura</p>
+            </div>
+
+            <div class="hidden sm:flex absolute -bottom-5 left-8 bg-royal-900 text-white rounded-full px-4 py-2.5 shadow-lg border-2 border-white items-center gap-2.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="text-xs font-bold tracking-wide">Aulas dinâmicas no Google Meet ou Presencial</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SOBRE MIM ==================== -->
+  <section id="sobre" class="py-20 sm:py-28 bg-white relative border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <div class="lg:col-span-5 reveal">
+          <div class="relative">
+            <div class="rounded-[2.25rem] overflow-hidden shadow-soft border-4 border-cream aspect-[4/4]">
+              <img 
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" 
+                alt="Aula descontraída de inglês" 
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x800/E11D48/FFFFFF?text=London+Experience'"
+              />
+            </div>
+
+            <div class="passport-stamp bg-cream/95 backdrop-blur-sm rounded-2xl p-4 sm:p-5 shadow-card max-w-[230px] absolute -bottom-6 -right-3 sm:-right-6">
+              <div class="flex items-center justify-between text-coral-600 mb-1">
+                <span class="text-[10px] font-black uppercase tracking-widest">UK IMMIGRATION</span>
+                <i data-lucide="plane" class="w-4 h-4"></i>
+              </div>
+              <p class="font-display font-bold text-royal-950 text-base leading-snug">
+                Vivência em Londres
+              </p>
+              <p class="text-xs text-slate-600 mt-1">
+                2 anos morando, estudando e ensinando em terras britânicas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 reveal">
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-coral-50 text-coral-600 text-xs font-extrabold uppercase tracking-wider mb-4">
+            <i data-lucide="heart-handshake" class="w-3.5 h-3.5"></i>
+            Nice to meet you!
+          </span>
+
+          <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-royal-950 leading-tight mb-6">
+            Muito prazer, sou a <span class="text-royal-900 underline decoration-sun-400 decoration-4 underline-offset-4">Camila</span> — sua parceira nessa jornada bilíngue.
+          </h2>
+
+          <div class="space-y-4 text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
+            <p>
+              Sou formada em <strong class="text-royal-950 font-semibold">Letras (Português/Inglês)</strong> e apaixonada por conectar pessoas através dos idiomas. Durante meus dois anos morando em <strong class="text-royal-950 font-semibold">Londres</strong>, descobri que falar inglês não tem nada a ver com perfeição gramatical — tem a ver com comunicação real, curiosidade e confiança.
+            </p>
+            <p>
+              Com certificação internacional <strong class="text-royal-950 font-semibold">Cambridge CELTA</strong>, criei uma metodologia leve, bem-humorada e 100% personalizada. Nas minhas aulas, trocamos a "decoreba" chata por trechos de séries, letras de músicas, notícias atuais e simulações reais do seu dia a dia.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+            <div class="p-4 rounded-3xl bg-royal-50/70 border border-royal-100">
+              <div class="w-10 h-10 rounded-full bg-royal-900 text-white flex items-center justify-center mb-3">
+                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-royal-950 text-sm">Letras &amp; CELTA</h3>
+              <p class="text-xs text-slate-600 mt-1">Formação sólida com metodologia moderna de ensino.</p>
+            </div>
+
+            <div class="p-4 rounded-3xl bg-coral-50/70 border border-coral-100">
+              <div class="w-10 h-10 rounded-full bg-coral-600 text-white flex items-center justify-center mb-3">
+                <i data-lucide="music" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-royal-950 text-sm">Cultura Pop &amp; Real</h3>
+              <p class="text-xs text-slate-600 mt-1">Séries, podcasts, viagens e expressões nativas.</p>
+            </div>
+
+            <div class="p-4 rounded-3xl bg-sun-50 border border-sun-200">
+              <div class="w-10 h-10 rounded-full bg-sun-500 text-royal-950 flex items-center justify-center mb-3">
+                <i data-lucide="smile" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-royal-950 text-sm">Zero Julgamento</h3>
+              <p class="text-xs text-slate-600 mt-1">Ambiente acolhedor para você errar, rir e evoluir.</p>
+            </div>
+          </div>
+
+          <a href="#portfolio" class="btn-pill inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-royal-900 hover:bg-royal-950 text-white font-bold text-sm shadow-glow-royal">
+            <span>Ver resultados dos meus alunos</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-sun-400"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. PORTFÓLIO / RESULTADOS & MATERIAIS ==================== -->
+  <section id="portfolio" class="py-20 sm:py-28 bg-cream relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sun-100 text-royal-950 text-xs font-extrabold uppercase tracking-wider mb-4">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 text-coral-600"></i>
+          Portfólio &amp; Histórias Reais
+        </span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-royal-950 mb-4">
+          Conquistas dos alunos &amp; <span class="text-coral-600 italic">materiais exclusivos</span>
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Um pouco do que construímos juntos: histórias de quem perdeu o medo de falar e recursos autorais criados para acelerar sua fluência.
+        </p>
+
+        <div class="inline-flex flex-wrap items-center justify-center gap-2 mt-8 p-1.5 rounded-full bg-white border border-slate-200 shadow-sm">
+          <button type="button" data-filter="all" class="portfolio-filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-royal-900 text-white">
+            Tudo (6)
+          </button>
+          <button type="button" data-filter="alunos" class="portfolio-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-600 hover:text-royal-900 transition-all">
+            Casos de Sucesso
+          </button>
+          <button type="button" data-filter="materiais" class="portfolio-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-600 hover:text-royal-900 transition-all">
+            Materiais &amp; Clubes
+          </button>
+        </div>
+      </div>
+
+      <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        
+        <article data-category="alunos" class="portfolio-card reveal group bg-white rounded-[2rem] p-7 border border-slate-100 shadow-card hover:shadow-soft hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold">
+                Caso de Sucesso • Carreira
+              </span>
+              <span class="text-2xl">💼</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-royal-950 mb-3 group-hover:text-coral-600 transition-colors">
+              Aprovação em entrevista internacional
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              "Em 4 meses de preparação focada em storytelling e simulações reais, o Rafael conquistou uma vaga remota para uma startup em Dublin, mesmo começando no nível intermediário inseguro."
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-royal-900 text-white font-bold text-xs flex items-center justify-center">RM</div>
+              <div>
+                <p class="text-xs font-bold text-royal-950">Rafael Mendes, 29</p>
+                <p class="text-[11px] text-slate-500">Product Designer • Dublin</p>
+              </div>
+            </div>
+            <span class="text-xs font-extrabold text-royal-900 bg-royal-50 px-3 py-1 rounded-full">B1 → C1</span>
+          </div>
+        </article>
+
+        <article data-category="materiais" class="portfolio-card reveal group bg-white rounded-[2rem] p-7 border border-slate-100 shadow-card hover:shadow-soft hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3.5 py-1 rounded-full bg-coral-50 text-coral-600 text-xs font-extrabold">
+                Material Autoral • E-book
+              </span>
+              <span class="text-2xl">📘</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-royal-950 mb-3 group-hover:text-coral-600 transition-colors">
+              Guia "Survival English in London"
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Apostila ilustrada com +120 expressões britânicas reais, gírias do metrô (Tube), pedidos em pubs, imigração e áudios gravados por mim para treinar o ouvido antes de embarcar.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-500">Incluso para todos os alunos</span>
+            <a href="#contato" class="text-xs font-extrabold text-coral-600 hover:underline inline-flex items-center gap-1">
+              Solicitar amostra <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </article>
+
+        <article data-category="alunos" class="portfolio-card reveal group bg-white rounded-[2rem] p-7 border border-slate-100 shadow-card hover:shadow-soft hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3.5 py-1 rounded-full bg-sun-100 text-amber-800 text-xs font-extrabold">
+                Caso de Sucesso • Viagem
+              </span>
+              <span class="text-2xl">✈️</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-royal-950 mb-3 group-hover:text-coral-600 transition-colors">
+              Viagem para Londres e Escócia sem perrengue
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              "A Mariana achava que travaria no aeroporto. Fizemos um intensivo de 10 semanas com roleplays de hotel, restaurantes e passeios. Ela voltou contando histórias incríveis!"
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-coral-600 text-white font-bold text-xs flex items-center justify-center">MC</div>
+              <div>
+                <p class="text-xs font-bold text-royal-950">Mariana Costa, 34</p>
+                <p class="text-[11px] text-slate-500">Arquiteta • Eurotrip</p>
+              </div>
+            </div>
+            <span class="text-xs font-extrabold text-coral-600 bg-coral-50 px-3 py-1 rounded-full">10 Semanas</span>
+          </div>
+        </article>
+
+        <article data-category="materiais" class="portfolio-card reveal group bg-white rounded-[2rem] p-7 border border-slate-100 shadow-card hover:shadow-soft hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3.5 py-1 rounded-full bg-royal-50 text-royal-900 text-xs font-extrabold">
+                Comunidade • Tea &amp; Talk
+              </span>
+              <span class="text-2xl">🫖</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-royal-950 mb-3 group-hover:text-coral-600 transition-colors">
+              Clube de Conversação Quinzenal
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Encontros temáticos em pequenos grupos via Google Meet com jogos, debates divertidos sobre cultura pop, podcasts e dinâmicas para perder a timidez falando com outras pessoas.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-500">Sábados às 10h</span>
+            <span class="text-xs font-extrabold text-royal-900 bg-sun-300/60 px-3 py-1 rounded-full">Bônus VIP</span>
+          </div>
+        </article>
+
+        <article data-category="alunos" class="portfolio-card reveal group bg-white rounded-[2rem] p-7 border border-slate-100 shadow-card hover:shadow-soft hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-extrabold">
+                Caso de Sucesso • Fluência
+              </span>
+              <span class="text-2xl">🗣️</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-royal-950 mb-3 group-hover:text-coral-600 transition-colors">
+              Destravando a fala em 3 meses
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              "O Lucas entendia tudo o que lia, mas congelava na hora de responder. Com aulas 100% em inglês e feedbacks sem pressão, hoje participa de reuniões semanais com o time dos EUA."
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-full bg-sun-500 text-royal-950 font-bold text-xs flex items-center justify-center">LA</div>
+              <div>
+                <p class="text-xs font-bold text-royal-950">Lucas Almeida, 26</p>
+                <p class="text-[11px] text-slate-500">Analista de Dados</p>
+              </div>
+            </div>
+            <span class="text-xs font-extrabold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">Destravado</span>
+          </div>
+        </article>
+
+        <article data-category="materiais" class="portfolio-card reveal group bg-white rounded-[2rem] p-7 border border-slate-100 shadow-card hover:shadow-soft hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3.5 py-1 rounded-full bg-coral-50 text-coral-600 text-xs font-extrabold">
+                Workshop • Cultura Pop
+              </span>
+              <span class="text-2xl">🎬</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-royal-950 mb-3 group-hover:text-coral-600 transition-colors">
+              Inglês com Séries Britânicas &amp; Músicas
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+              Roteiros de estudo exclusivos baseados em episódios de The Crown, Fleabag, Ted Lasso e sucessos da música internacional para destrinchar phrasal verbs e pronúncia conectada.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-slate-500">Material interativo</span>
+            <a href="#contato" class="text-xs font-extrabold text-coral-600 hover:underline inline-flex items-center gap-1">
+              Conhecer método <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. SERVIÇOS (ONLINE & PRESENCIAL) ==================== -->
+  <section id="servicos" class="py-20 sm:py-28 bg-white relative overflow-hidden border-t border-slate-100">
+    <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-royal-900 via-coral-600 to-sun-400"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royal-50 text-royal-900 text-xs font-extrabold uppercase tracking-wider mb-4">
+          <i data-lucide="compass" class="w-3.5 h-3.5 text-coral-600"></i>
+          Modalidades &amp; Trilhas
+        </span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-royal-950 mb-4">
+          Escolha o formato que combina com a <span class="text-royal-900 underline decoration-coral-600 decoration-4 underline-offset-4">sua rotina</span>
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Seja no conforto da sua casa via Google Meet ou tomando um café presencialmente, cada aula é desenhada sob medida para o seu objetivo.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14">
+        
+        <!-- Card 1: Aulas Online via Google Meet -->
+        <div class="reveal relative rounded-[2.5rem] bg-royal-950 text-white p-8 sm:p-10 shadow-soft overflow-hidden flex flex-col justify-between">
+          <div class="absolute -top-20 -right-20 w-64 h-64 rounded-full bg-royal-800/60 pointer-events-none"></div>
+          <div class="absolute bottom-10 -left-16 w-44 h-44 rounded-full bg-coral-600/20 blur-2xl pointer-events-none"></div>
+
+          <div class="relative z-10">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sun-400 text-royal-950 text-xs font-extrabold uppercase tracking-wider">
+                <i data-lucide="video" class="w-3.5 h-3.5"></i>
+                Mais Procurado
+              </span>
+              <span class="text-xs font-bold text-royal-200 bg-white/10 px-3.5 py-1.5 rounded-full">
+                Brasil &amp; Mundo 🌍
+              </span>
+            </div>
+
+            <h3 class="font-display font-bold text-2xl sm:text-3xl mb-3">
+              Aulas Online via Google Meet
+            </h3>
+            <p class="text-royal-100 text-sm sm:text-base leading-relaxed mb-7">
+              Aulas ao vivo super interativas, dinâmicas e sem deslocamento. Perfeito para quem busca flexibilidade de horário e tecnologia a favor do aprendizado.
+            </p>
+
+            <ul class="space-y-3.5 mb-8 text-sm sm:text-base">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-coral-600/30 text-coral-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </span>
+                <span>Lousa digital interativa com anotações compartilhadas em tempo real</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-coral-600/30 text-coral-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </span>
+                <span>Gravação de trechos e feedback personalizado de pronúncia após a aula</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-coral-600/30 text-coral-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </span>
+                <span>Horários flexíveis (manhã, almoço, noite) e reagendamento fácil</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-coral-600/30 text-coral-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </span>
+                <span>Aulas individuais (VIP) ou em duplas com amigos/parceiros</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="relative z-10 pt-4 border-t border-white/10">
+            <a href="#contato" data-service="Aulas Online via Google Meet" class="service-select-btn btn-pill w-full inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-coral-600 hover:bg-coral-500 text-white font-bold text-base shadow-glow-coral">
+              <span>Agendar Aula Online</span>
+              <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Aulas Presenciais -->
+        <div class="reveal relative rounded-[2.5rem] bg-cream text-royal-950 p-8 sm:p-10 border-2 border-royal-900/10 shadow-card overflow-hidden flex flex-col justify-between">
+          <div class="absolute -bottom-20 -right-20 w-64 h-64 rounded-full bg-sun-400/20 blur-2xl pointer-events-none"></div>
+
+          <div class="relative z-10">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royal-900 text-white text-xs font-extrabold uppercase tracking-wider">
+                <i data-lucide="coffee" class="w-3.5 h-3.5 text-sun-400"></i>
+                Experiência Imersiva
+              </span>
+              <span class="text-xs font-bold text-coral-600 bg-coral-50 px-3.5 py-1.5 rounded-full">
+                Vagas Limitadas
+              </span>
+            </div>
+
+            <h3 class="font-display font-bold text-2xl sm:text-3xl mb-3">
+              Aulas Presenciais (Cafés &amp; Estúdio)
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-7">
+              Encontros presenciais descontraídos em cafeterias selecionadas, no meu estúdio de ensino ou no conforto do seu domicílio/escritório.
+            </p>
+
+            <ul class="space-y-3.5 mb-8 text-sm sm:text-base text-slate-700">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-royal-100 text-royal-900 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </span>
+                <span>Conversação natural cara a cara em ambiente acolhedor e inspirador</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-royal-100 text-royal-900 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </span>
+                <span>Jogos de tabuleiro, flashcards físicos e dinâmicas práticas de imersão</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-royal-100 text-royal-900 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </span>
+                <span>Opção individual ou em duplas para dividir o investimento</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-royal-100 text-royal-900 flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-4 h-4"></i>
+                </span>
+                <span>Acompanhamento semanal pelo WhatsApp para dúvidas rápidas</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="relative z-10 pt-4 border-t border-slate-200">
+            <a href="#contato" data-service="Aulas Presenciais" class="service-select-btn btn-pill w-full inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-full bg-royal-900 hover:bg-royal-950 text-white font-bold text-base shadow-glow-royal">
+              <span>Consultar Disponibilidade Presencial</span>
+              <i data-lucide="map-pin" class="w-5 h-5 text-sun-400"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Specialized Tracks -->
+      <div class="reveal">
+        <p class="text-center text-xs font-extrabold uppercase tracking-widest text-slate-400 mb-6">
+          Trilhas de Aprendizado Personalizadas (Disponíveis em ambas as modalidades)
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <div class="p-6 rounded-3xl bg-cream border border-slate-200/80 hover:border-coral-300 transition-colors flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-coral-100 text-coral-600 flex items-center justify-center shrink-0 text-2xl">
+              💬
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-lg text-royal-950">Conversação &amp; Fluência</h4>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                Para quem quer pensar em inglês, expandir vocabulário e conversar com naturalidade sobre qualquer assunto.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-cream border border-slate-200/80 hover:border-sun-400 transition-colors flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-sun-100 text-amber-700 flex items-center justify-center shrink-0 text-2xl">
+              🧳
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-lg text-royal-950">Inglês para Viagens</h4>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                Intensivo prático para aeroportos, hotéis, compras, emergências e conexões culturais pelo mundo.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-3xl bg-cream border border-slate-200/80 hover:border-royal-300 transition-colors flex items-start gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-royal-100 text-royal-900 flex items-center justify-center shrink-0 text-2xl">
+              🚀
+            </div>
+            <div>
+              <h4 class="font-display font-bold text-lg text-royal-950">Business &amp; Entrevistas</h4>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
+                Prepare seu currículo, LinkedIn, apresentações e entrevistas para conquistar vagas internacionais.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 6. CONTATO & AULA EXPERIMENTAL ==================== -->
+  <section id="contato" class="py-20 sm:py-28 bg-royal-950 text-white relative overflow-hidden">
+    <div class="absolute top-0 right-0 w-96 h-96 bg-coral-600/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-sun-400/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        
+        <div class="lg:col-span-6 reveal">
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 text-sun-400 text-xs font-extrabold uppercase tracking-wider mb-5">
+            <i data-lucide="calendar-heart" class="w-4 h-4"></i>
+            First Step • Sem compromisso
+          </span>
+
+          <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight mb-5">
+            Bora tomar um café virtual e fazer sua <span class="text-sun-400 italic">aula experimental gratuita</span>?
+          </h2>
+
+          <p class="text-royal-100 text-base sm:text-lg leading-relaxed mb-8">
+            Em 30 minutinhos de bate-papo leve, vamos nos conhecer, entender seus objetivos, mapear seu nível atual sem provas chatas e montar seu plano ideal de estudos.
+          </p>
+
+          <div class="p-6 sm:p-7 rounded-[2rem] bg-white/10 backdrop-blur-md border border-white/15 mb-6">
+            <p class="text-sm font-semibold text-royal-100 mb-4">
+              Prefere agilidade? Me chama direto no WhatsApp que eu respondo rapidinho:
+            </p>
+            <a 
+              href="https://wa.me/5544999642229?text=Ol%C3%A1%2C%20Teacher%20Camila!%20Vi%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20aula%20experimental%20de%20ingl%C3%AAs." 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="btn-pill w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-[#22C55E] hover:bg-[#16A34A] text-white font-extrabold text-base shadow-glow-green"
+            >
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+              </svg>
+              <span>Chamar no WhatsApp Agora</span>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-6 text-xs sm:text-sm text-royal-200">
+            <span class="flex items-center gap-2">
+              <i data-lucide="clock" class="w-4 h-4 text-sun-400"></i>
+              Resposta em até 2h
+            </span>
+            <span class="flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-4 h-4 text-sun-400"></i>
+              100% gratuito e sem pressão
+            </span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 reveal">
+          <div class="bg-white text-royal-950 rounded-[2.5rem] p-7 sm:p-10 shadow-2xl">
+            <h3 class="font-display font-bold text-2xl text-royal-950 mb-1">
+              Ou deixe seus dados aqui ✨
+            </h3>
+            <p class="text-sm text-slate-500 mb-6">
+              Preencha rapidinho e o WhatsApp já abre com a mensagem pronta.
+            </p>
+
+            <form id="contact-form" class="space-y-4">
+              <div>
+                <label for="name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Seu Nome</label>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name" 
+                  required 
+                  placeholder="Ex: Ana Paula Silva"
+                  class="w-full px-4 py-3.5 rounded-2xl bg-cream border border-slate-200 text-sm font-medium focus:outline-none focus:border-royal-900 focus:ring-2 focus:ring-royal-900/10 transition-all"
+                />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="whatsapp" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">WhatsApp</label>
+                  <input 
+                    type="tel" 
+                    id="whatsapp" 
+                    name="whatsapp" 
+                    required 
+                    placeholder="(44) 99999-9999"
+                    class="w-full px-4 py-3.5 rounded-2xl bg-cream border border-slate-200 text-sm font-medium focus:outline-none focus:border-royal-900 focus:ring-2 focus:ring-royal-900/10 transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="modality" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Modalidade Preferida</label>
+                  <select 
+                    id="modality" 
+                    name="modality"
+                    class="w-full px-4 py-3.5 rounded-2xl bg-cream border border-slate-200 text-sm font-medium focus:outline-none focus:border-royal-900 focus:ring-2 focus:ring-royal-900/10 transition-all"
+                  >
+                    <option value="Aulas Online via Google Meet">Online (Google Meet)</option>
+                    <option value="Aulas Presenciais">Presencial (Café / Domicílio)</option>
+                    <option value="Ainda estou em dúvida">Ainda estou em dúvida</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="goal" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Qual seu principal objetivo?</label>
+                <textarea 
+                  id="goal" 
+                  name="goal" 
+                  rows="3" 
+                  placeholder="Ex: Quero destravar a conversação para viajar no final do ano..."
+                  class="w-full px-4 py-3 rounded-2xl bg-cream border border-slate-200 text-sm font-medium focus:outline-none focus:border-royal-900 focus:ring-2 focus:ring-royal-900/10 transition-all resize-none"
+                ></textarea>
+              </div>
+
+              <button 
+                type="submit" 
+                class="btn-pill w-full inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-royal-900 hover:bg-royal-950 text-white font-bold text-base shadow-glow-royal mt-2"
+              >
+                <span>Solicitar Aula Experimental</span>
+                <i data-lucide="send" class="w-4 h-4 text-sun-400"></i>
+              </button>
+            </form>
+
+            <div id="form-feedback" class="hidden mt-6 p-5 rounded-3xl bg-emerald-50 border border-emerald-200 text-emerald-950">
+              <div class="flex items-start gap-3">
+                <div class="w-9 h-9 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="check" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="font-display font-bold text-base">Yay! Tudo pronto para enviar! 🎉</h4>
+                  <p id="feedback-text" class="text-xs sm:text-sm text-emerald-800 mt-1 leading-relaxed">
+                    Abrimos o WhatsApp com os seus dados preenchidos para você enviar direto para a Teacher Camila.
+                  </p>
+                  <button type="button" id="reset-form-btn" class="mt-3 text-xs font-extrabold text-royal-900 underline">
+                    Enviar outra mensagem
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. RODAPÉ MINIMALISTA ==================== -->
+  <footer class="bg-white border-t border-slate-200/80 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        
+        <div class="flex flex-col items-center md:items-start text-center md:text-left">
+          <a href="#" class="flex items-center gap-2.5 mb-2">
+            <div class="w-9 h-9 rounded-full bg-royal-900 flex items-center justify-center text-white font-display font-bold text-base">
+              <span class="text-sun-400">C</span>A
+            </div>
+            <span class="font-display font-bold text-lg text-royal-950">Teacher Camila Andrade</span>
+          </a>
+          <p class="font-display italic text-sm text-coral-600 font-semibold">
+            "Speak your mind, explore the world."
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-semibold text-slate-600">
+          <a href="#sobre" class="hover:text-royal-900 transition-colors">Sobre</a>
+          <a href="#portfolio" class="hover:text-royal-900 transition-colors">Portfólio</a>
+          <a href="#servicos" class="hover:text-royal-900 transition-colors">Serviços</a>
+          <a href="#contato" class="hover:text-royal-900 transition-colors">Contato</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="btn-pill w-10 h-10 rounded-full bg-cream border border-slate-200 flex items-center justify-center text-royal-900 hover:bg-coral-600 hover:text-white hover:border-coral-600">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="btn-pill w-10 h-10 rounded-full bg-cream border border-slate-200 flex items-center justify-center text-royal-900 hover:bg-royal-900 hover:text-white hover:border-royal-900">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="btn-pill w-10 h-10 rounded-full bg-cream border border-slate-200 flex items-center justify-center text-royal-900 hover:bg-coral-600 hover:text-white hover:border-coral-600">
+            <i data-lucide="youtube" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+        <p>© 2026 Teacher Camila Andrade. Todos os direitos reservados.</p>
+        <p>Feito com ☕ e paixão por idiomas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile WhatsApp Quick Button -->
+  <a 
+    href="https://wa.me/5544999642229?text=Ol%C3%A1%2C%20Teacher%20Camila!%20Gostaria%20de%20saber%20mais%20sobre%20as%20aulas%20de%20ingl%C3%AAs." 
+    target="_blank" 
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp"
+    class="btn-pill fixed bottom-5 right-5 z-40 sm:hidden w-14 h-14 rounded-full bg-[#22C55E] text-white flex items-center justify-center shadow-glow-green"
+  >
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+    </svg>
+  </a>
+
+  <!-- Script na pasta script/ -->
+  <script src="script/main.js"></script>
+</body>
+</html>
